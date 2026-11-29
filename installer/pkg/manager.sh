@@ -73,7 +73,12 @@ pkg_update()
     esac
     pkg_update_attempt "$@" && return 0
     status=$?
-    flag=$(pkg_ipv4_flag "$PKG_MANAGER") || return "$status"
+    if ! flag=$(pkg_ipv4_flag "$PKG_MANAGER"); then
+        [ "$PKG_MANAGER" = apk ] || return "$status"
+        log_warn "APK refresh failed (exit $status). Retrying once with the configured repositories."
+        pkg_update_attempt "$@"
+        return $?
+    fi
     log_warn "Index refresh failed; retrying $PKG_MANAGER with $flag."
     pkg_update_attempt "$flag" "$@"
 }
@@ -228,9 +233,16 @@ pkg_install()
     if [ "${2:-}" = repair ]; then
         # The bootstrap probe already proved this dependency is unusable.
         # Repair a registered package; install a missing one without consulting the cache.
+        if [ "$PKG_MANAGER" = apk ]; then
+            if pkg_installed_live "$PACKAGE_NAME"; then
+                apk fix --timeout 10 --reinstall "$PACKAGE_NAME"
+            else
+                apk add --timeout 10 "$PACKAGE_NAME"
+            fi
+            return $?
+        fi
         if pkg_installed_live "$PACKAGE_NAME"; then
             case "$PKG_MANAGER" in
-                apk) apk fix --reinstall "$PACKAGE_NAME" ;;
                 opkg) opkg install --force-reinstall "$PACKAGE_NAME" ;;
             esac
             return $?

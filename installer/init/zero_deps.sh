@@ -187,6 +187,17 @@ bootstrap_dnsmasq() (
     return 1
 )
 
+# Read APK's configured repository indexes, excluding the installed database.
+# Payloads may still need the network. Native add/fix resolves and verifies them.
+bootstrap_apk_cached_candidate()
+{
+    local name
+    name=$(apk --no-network query --from repositories --summarize name "$1" 2>>"$DEP_LOG") &&
+        [ "$name" = "$1" ] && return 0
+    log_error "No readable cached repository candidate for [$1]. See [$DEP_LOG]."
+    return 1
+}
+
 deploy_system_dependencies()
 {
     DAYPASS_DEFERRED_DEPS=""
@@ -247,23 +258,23 @@ deploy_system_dependencies()
 
     # Package manager output is kept (instead of being thrown away) so a failed
     # install can actually be diagnosed by the user.
-    DEP_LOG="/tmp/daypass_deps_install.log"
-    : > "$DEP_LOG" 2>/dev/null || DEP_LOG="/dev/null"
-
-    pkg_update || {
-        local refresh_status=$?
-        log_error "Cannot refresh $PKG_MANAGER indexes for required dependencies."
-        if [ "$PKG_MANAGER" = apk ]; then
-            DAYPASS_DEFERRED_DEPS="${MISSING_PACKAGES# }"
-            if [ "$DNSMASQ_FULL_MISSING" -eq 1 ]; then
-                DAYPASS_DEFERRED_DEPS="${DAYPASS_DEFERRED_DEPS:+$DAYPASS_DEFERRED_DEPS }dnsmasq-full"
-            fi
-        fi
-        return "$refresh_status"
-    }
+    local DEP_LOG PKG_UPDATE_LOG refresh_status=0 failed_packages=""
+    DEP_LOG=$(mktemp /tmp/daypass-deps.XXXXXX) || return 1
+    PKG_UPDATE_LOG="$DEP_LOG"
+    pkg_update || refresh_status=$?
+    if [ "$refresh_status" -ne 0 ]; then
+        log_warn "$PKG_MANAGER refresh failed (exit $refresh_status). Details: [$DEP_LOG]"
+        cat "$DEP_LOG" >&2
+        [ "$PKG_MANAGER" = apk ] || return "$refresh_status"
+        log_warn "Trying cached candidates for the missing tools. Index freshness and payload availability are unknown."
+    fi
 
     if [ -n "$MISSING_PACKAGES" ]; then
         for pkg in $MISSING_PACKAGES; do
+            if [ "$refresh_status" -ne 0 ] && ! bootstrap_apk_cached_candidate "$pkg"; then
+                failed_packages="$failed_packages $pkg"
+                continue
+            fi
             (pkg_install "$pkg" repair >> "$DEP_LOG" 2>&1) &
             BG_PID=$!
 
@@ -279,9 +290,9 @@ deploy_system_dependencies()
                 INSTALL_STATUS=$?
             fi
 
-            if [ "$INSTALL_STATUS" -eq 0 ]; then
-                log_success "Package [$pkg] installed successfully."
-            else
+            if [ "$INSTALL_STATUS" -ne 0 ]; then
+                failed_packages="$failed_packages $pkg"
+                tail -n 12 "$DEP_LOG" >&2
                 log_warn "Package [$pkg] failed or finished with warnings (exit $INSTALL_STATUS)."
                 log_warn "Package manager log : [$DEP_LOG]"
             fi
@@ -292,22 +303,29 @@ deploy_system_dependencies()
     UNVERIFIED_TOOLS=""
     VERIFY_FAILED=0
     for pkg in $MISSING_PACKAGES; do
-        if tool_is_available "$pkg"; then
+        if ! echo " $failed_packages " | grep -Fq " $pkg " && tool_is_available "$pkg" &&
+            { [ "$PKG_MANAGER" != apk ] || pkg_installed_live "$pkg"; }; then
             log_success "Verified : [$pkg] is ready! ($TOOL_REASON)"
         else
             VERIFY_FAILED=1
             UNVERIFIED_TOOLS="$UNVERIFIED_TOOLS $pkg"
-            log_error "Required dependency [$pkg] unavailable: $TOOL_REASON"
+            log_error "Required dependency [$pkg] could not be installed and verified. See [$DEP_LOG]."
         fi
     done
 
     if [ "$VERIFY_FAILED" -eq 1 ]; then
         log_warn "Some required tools could not be verified after installation :${UNVERIFIED_TOOLS}"
         log_warn "DayPass may not work correctly until they are installed."
+        [ "$PKG_MANAGER" != apk ] || DAYPASS_DEFERRED_DEPS="${UNVERIFIED_TOOLS# }"
         return 1
     fi
 
     if [ "$DNSMASQ_FULL_MISSING" -eq 1 ]; then
+        if [ "$refresh_status" -ne 0 ]; then
+            DAYPASS_DEFERRED_DEPS=dnsmasq-full
+            log_warn "DNS replacement requires refreshed indexes. Existing DNS configuration preserved."
+            return "$refresh_status"
+        fi
         bootstrap_dnsmasq || return 1
         log_success "dnsmasq-full installed and DNS service restarted."
     elif [ "$PKG_DB_OK" -eq 1 ]; then
@@ -316,6 +334,7 @@ deploy_system_dependencies()
 
     # Final verdict : a required tool that still has no binary is a real failure,
     # not something to report as a success.
+    rm -f "$DEP_LOG"
     log_success "All system dependencies configured successfully!"
 }
 
