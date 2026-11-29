@@ -85,6 +85,7 @@ download_package()
 
 deploy_targeted_packages()
 (
+    require_package_bootstrap || return 1
 
     mkdir -p "$(dirname "$INSTALL_LOG")" || return 1
     mf_migrate_from_log || { log_error "Cannot preserve existing package records."; return 1; }

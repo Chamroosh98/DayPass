@@ -185,6 +185,14 @@ ui_run() {
     local label="${2:-$1}"
     if [ "$#" -ge 2 ]; then shift 2; else shift "$#"; fi
 
+    case "$fn" in
+        config_manager_menu|profile_manager_menu|proxy_engine_menu|clean_ip_menu|node_balancer_menu|probe_selected_nodes|apply_balancer|health_checker_menu)
+            if ! command -v jq >/dev/null 2>&1; then
+                log_error "$label requires jq. Restore repository access and restart DayPass to install it."
+                ui_pause
+                return 1
+            fi ;;
+    esac
     if command -v "$fn" >/dev/null 2>&1; then
         "$fn" "$@" || return $?
         return 0

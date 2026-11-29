@@ -124,6 +124,7 @@ inspect_and_confirm_updates()
 
 update_packages_menu()
 {
+    require_package_bootstrap || return 1
     local UPDATE_FEEDS="" UPDATE_PATCHES="" FINAL_PACKAGES="" PACKAGES_TO_PROCESS=""
     local INSPECT_MODULE_ID="" INSPECT_MODULE_TITLE="" INSPECT_MODULE_CATEGORY=""
     render_persistent_header

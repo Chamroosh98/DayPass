@@ -189,6 +189,7 @@ bootstrap_dnsmasq() (
 
 deploy_system_dependencies()
 {
+    DAYPASS_DEFERRED_DEPS=""
     detect_package_manager
     
     if [ -z "$OW_MAJOR_VER" ]; then
@@ -252,6 +253,12 @@ deploy_system_dependencies()
     pkg_update || {
         local refresh_status=$?
         log_error "Cannot refresh $PKG_MANAGER indexes for required dependencies."
+        if [ "$PKG_MANAGER" = apk ]; then
+            DAYPASS_DEFERRED_DEPS="${MISSING_PACKAGES# }"
+            if [ "$DNSMASQ_FULL_MISSING" -eq 1 ]; then
+                DAYPASS_DEFERRED_DEPS="${DAYPASS_DEFERRED_DEPS:+$DAYPASS_DEFERRED_DEPS }dnsmasq-full"
+            fi
+        fi
         return "$refresh_status"
     }
 
@@ -310,4 +317,11 @@ deploy_system_dependencies()
     # Final verdict : a required tool that still has no binary is a real failure,
     # not something to report as a success.
     log_success "All system dependencies configured successfully!"
+}
+
+require_package_bootstrap()
+{
+    [ -z "${DAYPASS_DEFERRED_DEPS:-}" ] && return 0
+    log_error "Package setup is incomplete [$DAYPASS_DEFERRED_DEPS]. Restore repository access and restart DayPass."
+    return 1
 }

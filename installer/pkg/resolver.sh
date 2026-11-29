@@ -642,6 +642,7 @@ _pr_rollback()
 
 install_profile()
 (
+    require_package_bootstrap || return 1
     _ip_profile="${1:-}"
 
     resolve_profile "$_ip_profile" || return 1

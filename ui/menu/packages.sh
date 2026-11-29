@@ -79,6 +79,7 @@ install_profile_interactive()
 
 packages_menu()
 {
+    require_package_bootstrap || { ui_pause; return 1; }
     local HELP_MODULE_ID="packages"
 
     while true; do

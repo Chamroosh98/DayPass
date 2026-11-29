@@ -334,6 +334,7 @@ _pu_category_menu() {
 # Interactive purge (maintenance menu option 1)
 # ------------------------------------------------------------
 purge_menu() {
+    command -v jq >/dev/null 2>&1 || { log_error "Package purge requires jq. Restore repository access and restart DayPass."; return 1; }
     if command -v mf_migrate_from_log >/dev/null 2>&1; then
         mf_migrate_from_log || { log_error "Package registry migration failed."; return 1; }
     fi

@@ -220,6 +220,7 @@ pkg_cache_add()
 # Install a specific single package via system package manager
 pkg_install()
 {
+    require_package_bootstrap || return 1
     PACKAGE_NAME="$1"
     [ -z "$PACKAGE_NAME" ] && return 1
     [ -z "${PKG_MANAGER:-}" ] && detect_package_manager

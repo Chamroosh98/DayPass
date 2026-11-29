@@ -294,15 +294,22 @@ fi
 check_version || exit 1
 network_bootstrap_startup
 
-# Public-host diagnostics remain available from the diagnostics menu.
-# Dependency installs and manifest validation below check the configured sources.
+network_check || log_warn "Public connectivity checks failed. Configured package sources are checked separately."
 
 # 3. System environment discovery & version validation
 detect_system_architecture
 
 # 4. Core dependency initialization => with delay (2 secs) to ensure system stability after installing the dnsmasq-full tool!
-deploy_system_dependencies || exit 1
-initialize_installer || exit 1
+if deploy_system_dependencies; then
+    initialize_installer || exit 1
+elif [ -n "${DAYPASS_DEFERRED_DEPS:-}" ]; then
+    log_warn "Package setup deferred [$DAYPASS_DEFERRED_DEPS]. Restore repository access and restart DayPass."
+    TMP_DIR=/tmp/daypass
+    mkdir -p "$TMP_DIR" || exit 1
+    MANIFEST_FILE=""
+else
+    exit 1
+fi
 
 # 5. Optional Automatic UCI Config Backup
 if command -v backup_configs >/dev/null 2>&1; then
