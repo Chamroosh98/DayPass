@@ -1,0 +1,2206 @@
+{
+  "release": "25.12",
+  "generated_at": "2026-12-05T07:28:55Z",
+  "download_base": "https://cdn.jsdelivr.net/gh/Chamroosh98/DayPass@packages/release/v25",
+  "architectures": [
+    {
+      "name": "x86_64",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "x86_64/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "8b61c563cb48a0465da8d3ed1cb7b082a4e422e7620bc8e9110d09fe1a756ac7",
+            "size": 384826
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "x86_64/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "e3eb74667d6579d86d7232a01a62407a3e65eac6b14ab85b18e463d6f0e141da",
+            "size": 24440
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "x86_64/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "b025ed3213e00db5d9f48f3b2d68c718b6fd7e7182c1e8d7c8e756289500edb1",
+            "size": 25575
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "x86_64/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "7df989b4b351babe80d988c29f406a024b1b3dd68f708cd72fc23d0208f75e2f",
+            "size": 21667
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "x86_64/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "2b66ee4cd8a8a5c3b931b6399730fd3bd1d7ead306c34a2899f7e9c0aceab4c6",
+            "size": 21951
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "x86_64/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "85bbddf494ea2d2163eb42158f80fcc2d05dcdab2b8c7c617ed6e3ef2f0dc98d",
+            "size": 875956
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "x86_64/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "2b1d028588cc0e394fa57e63e3dd2d6f5378cd0e5ae137b0e82a8752b40009b6",
+            "size": 17567
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "x86_64/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "cb37d7a4b747b9298f2a3793f247f994f630af9738a1ece4aebad5bc8a2ecc04",
+            "size": 286854
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "x86_64/dns2socks-2.1-r3.apk",
+            "sha256": "0ffe91b93b936be5c394d1fbe7e0a113e908bd4056ccd7730193669c606b37dc",
+            "size": 10745
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "x86_64/geoview-0.2.9-r1.apk",
+            "sha256": "32f8fd23d70c722e5fbd336e2b40dae0d8d810d03d8e85fe94de6f5c638408af",
+            "size": 3317026
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "x86_64/hysteria-2.14.0-r1.apk",
+            "sha256": "8ae55261f7d917d5ad8377873bd5327d83255edcf9b27d5b6be2b7d9743798b9",
+            "size": 9510013
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "x86_64/ipt2socks-1.1.4-r3.apk",
+            "sha256": "4b4f13fb80b3eed7eac469b6b81da5317479c8fcaf8644677440fade42613eee",
+            "size": 26603
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "x86_64/microsocks-1.0.5-r2.apk",
+            "sha256": "4f812ad26332bddc1ee9b3796536edd0d96ce2e6b9c041d39a03a609683f2d68",
+            "size": 8115
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "x86_64/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "60a87775399c521f047f801b7a265f31fec2c415f234cff06dd5c83e378fb44f",
+            "size": 4189242
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "x86_64/shadow-tls-0.2.25-r1.apk",
+            "sha256": "9f283185279e5eef29e702c1a38d6eb9f0943a36a3f2e73eca74a841ca80e901",
+            "size": 1593664
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "x86_64/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "a36975d6b096b8c011c52b252f45072aa20c472499f18741e61856b44c4abc05",
+            "size": 4090204
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "x86_64/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "68a727140a59d785b07719b1863e0b63e566bc56608dfaac9fe98bbfa7e552ef",
+            "size": 3320265
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "x86_64/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "e773e2bf6fb4159000da2530cbac73ff9f79abfc9fc028572535ff90f61dcc3e",
+            "size": 3264801
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "x86_64/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "b542d28b2c7069786bdc5e3c1a5932263d9ffed77af255e45fc3d3221d5c4eb3",
+            "size": 4271474
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "x86_64/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "6c331f9abde3ea8e110af7bcdc7b07e88df41da67236040ead989590e1bcfd7b",
+            "size": 952055
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "x86_64/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "25687035e281171de3426e9c4db2fa364f23d0e59a3f3f0bb1c4c942dd134145",
+            "size": 2873
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "x86_64/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "ad76947fec1522a62e60335cc3b6b250fd31d79ec955562f999f607ddfd72bcc",
+            "size": 63970
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "x86_64/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "4a7b67b931ecc3687a399890cd920d502315e1a3197c52bc826e8d7a66ea103e",
+            "size": 2872
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "x86_64/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "2fb70a7ee1fa58d0c2a100796d81a17a0c4d39789939b5a5a57186d600556b78",
+            "size": 56183
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "x86_64/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "e535e5657c03148f3b51f37f3787b0659645e9a0b068b53b097f8c582fcce99f",
+            "size": 66434
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "x86_64/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "23d30e80e7c9a0f9567aad72661cee0aa5c4b9363d784f210d4e9bf249f1ffde",
+            "size": 30840
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "x86_64/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "ff946d2776781de18145f6a544b9a3941cb80566478ea13b9e2c03da93165389",
+            "size": 33187
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "x86_64/sing-box-1.14.7-r1.apk",
+            "sha256": "30d3fbd7a82bab84545eb4e8ffa6a83acbc06a2b5aaaf83f783fcf9e4d583bf4",
+            "size": 21537720
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "x86_64/tcping-0.3-r1.apk",
+            "sha256": "cca85da646f2d9100d29c137b3593ac84faaa54301244cd9b39b059cfa27fb16",
+            "size": 4181
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "x86_64/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "x86_64/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "x86_64/xray-core-26.11.9-r1.apk",
+            "sha256": "3e9c873cd2ad52dfd585a53849a9216683e6731c2a1045c8a5ab874aedac403a",
+            "size": 12205418
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "x86_64/xray-plugin-1.8.24-r1.apk",
+            "sha256": "f13e5899f48fe4b3762f9c159b796d08aa8d90711d6b87039aa727f12bdb607d",
+            "size": 7503130
+          }
+        ]
+      }
+    },
+    {
+      "name": "mipsel_24kc",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "mipsel_24kc/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "21fb8bbe4268579c2afd5b28339aaa34429b3d73b1310a9121cc9b26f122b351",
+            "size": 384826
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "mipsel_24kc/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "bd09cf1c3749fcb171ffc18776955f831d9c30b5aa6f1be5a0b130c8b793017d",
+            "size": 24441
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "mipsel_24kc/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "cd1eb35aef2ede32045665b153d1db752edc08b1192a90f193c664323f8c576d",
+            "size": 25576
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "mipsel_24kc/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "62e83401c6fa8ebf2774cab4b501f1546a03c74a7a5e0b467e1b0cdcbda2e64a",
+            "size": 21665
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "mipsel_24kc/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "ac4bdcbf78277834e50b9e5b44875be021298d697f905af431739bb4bf8d55ab",
+            "size": 21951
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "mipsel_24kc/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "881896e34201f7ec21ca74fd7d5b4a480aba91aa76e816520bb751752a0cbb0a",
+            "size": 875954
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "mipsel_24kc/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "6a2b803389a64caed24d4130e0a0a1d6405b2035b7fad6fe6df6da01f0a05022",
+            "size": 17564
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "mipsel_24kc/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "0c7012b53bb06e499bbe5ca24775b4c5a9c05be2bbee9c6604ec13fa5b549a62",
+            "size": 300709
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "mipsel_24kc/dns2socks-2.1-r3.apk",
+            "sha256": "a102c093b00c561cd4a2ded64974416f747e7d1a18703adeccd5b15ae1f39dfd",
+            "size": 11064
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "mipsel_24kc/geoview-0.2.9-r1.apk",
+            "sha256": "ce4b6dce0de5e2703b92e7597833ee0a59f1003dcf92d0d9801e857ecb5d8b46",
+            "size": 3098381
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "mipsel_24kc/hysteria-2.14.0-r1.apk",
+            "sha256": "8a5729a9766ab4462cdea1a0d2c0ff75e9aa8d2b10a318741c0867e32af00a43",
+            "size": 8509969
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "mipsel_24kc/ipt2socks-1.1.4-r3.apk",
+            "sha256": "84551f73323787b013a9139fdde78067c024619d8b52b9e01e0aad6a5e58a3c2",
+            "size": 25134
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "mipsel_24kc/microsocks-1.0.5-r2.apk",
+            "sha256": "ac09cc38426ddcb6379fd5be9c85b9526bb72ef5aa84f5c0f9c6d92fa8c6a992",
+            "size": 6869
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "mipsel_24kc/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "abeba62e50c5a8a45347db31e298bca7dad7f0b1027ce964f7b98ef7ba4c2536",
+            "size": 4586655
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "mipsel_24kc/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "e0bbcc5e314f5363f24587ec14544e285a87ffb494ea36e53a7364cb757048b0",
+            "size": 4157412
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "mipsel_24kc/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "c909dd3aaca0c18628aa7abd47bfdb25c45a1d554a0a4d05f350b39b0930ff08",
+            "size": 3329629
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "mipsel_24kc/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "f106e2099a06e63d9d7e416dc6d9241b9ef1aaf0357397f270c0b3a71fe640db",
+            "size": 3267413
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "mipsel_24kc/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "7b26463965b14d9c64700464b128f87362d374c48ee0ce1be46f9d4bf188dba7",
+            "size": 4356505
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "mipsel_24kc/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "6ef7d2b4e6c503e4ff0b18068dcfd0c9fe92db089e85c63208381728ebbac687",
+            "size": 1048183
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "mipsel_24kc/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "a41298361597cd9850bbe964228fb91291d4b64dd86527712e46c145ac2260bb",
+            "size": 2811
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "mipsel_24kc/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "a961a81bdea1cdee81dc4c56cc7bc42e4c6e852897d8712d3d359cf75e443cea",
+            "size": 63717
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "mipsel_24kc/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "03855d61871e257df3674d0caf5cbf9e34779f957e7e7499bb830fe9ed38b633",
+            "size": 2877
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "mipsel_24kc/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "7a0c43b8cdd196558a1aade71cfe758862163f82682bfcd328356ffceb7d2245",
+            "size": 57415
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "mipsel_24kc/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "85e882a77d93cf7baff57a557910675327e495ac58111a16b0d97da6cafa96fd",
+            "size": 65719
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "mipsel_24kc/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "0144d9c9119087082269d3b0f3b4c087ce5b205992fc81a3fce5ad98c597958a",
+            "size": 24520
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "mipsel_24kc/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "d1ca9f96e5b3abc1a5eb8c8681850419337fbdfd4e208c80ae746b0a400fcc3a",
+            "size": 26403
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "mipsel_24kc/tcping-0.3-r1.apk",
+            "sha256": "1e582dcec69c8ba1809630d305dd2c36c8874e635937be580f29f2f74e6d39cf",
+            "size": 4168
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "mipsel_24kc/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "mipsel_24kc/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "mipsel_24kc/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "ac3879d13a8e27f8b386a4232a16bd29be04286d02b41ca5be0c8a8908b27ee1",
+            "size": 6260027
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "mipsel_24kc/xray-core-26.11.9-r1.apk",
+            "sha256": "c0ac8c71f215ba9ab262f30c2fdb31db3f51c9cc232256b439c312ec6a8670c3",
+            "size": 10826896
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "mipsel_24kc/xray-plugin-1.8.24-r1.apk",
+            "sha256": "73bcbdd7199bb1f13ab98d785f5f3f0bdbae8869963ff8ef17a8c91c105f36b0",
+            "size": 6696457
+          }
+        ]
+      }
+    },
+    {
+      "name": "i386_pentium4",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "i386_pentium4/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "285fed9e083c541626c3cde9cd2f9842bede21d663c6619aabc9d748093c8355",
+            "size": 384827
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "i386_pentium4/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "d48c1e4262c698cb61a9090ba4b530d05be04e6a6d874cfdff577f329dd3625e",
+            "size": 24440
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "i386_pentium4/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "f87e3295edfe7792e14e6abc28515dd468497860eadc92c646b0e8023b704659",
+            "size": 25577
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "i386_pentium4/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "44adf1f3b3569393dea120608454d8c014729b16209f963d81b1c9e9197d7ec3",
+            "size": 21667
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "i386_pentium4/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "98138f9df9a43defefa32e577089165b8def160f40014803d017fe35d3e82693",
+            "size": 21951
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "i386_pentium4/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "bbb55f66737779dcb592136cfb9fb1377b90a9960245a699c2da8e649bac5633",
+            "size": 875955
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "i386_pentium4/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "dbf38bcecfe310af78db1dec52f8a992e2a083fb5d53b9c30d2e453cde272a60",
+            "size": 17563
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "i386_pentium4/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "0db93b372a7459378557dcdfa000b86baa73e7a839a216ef80877777c4b142eb",
+            "size": 278790
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "i386_pentium4/dns2socks-2.1-r3.apk",
+            "sha256": "e4fec6403de16c7bbe770e0a8621cc15de3b2c4156bf1fe7dcb552bbe3539832",
+            "size": 9887
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "i386_pentium4/geoview-0.2.9-r1.apk",
+            "sha256": "9ac860013cb4126e51c0ae8350e3a5d2e3be0c084ae418f60c40370e453de46a",
+            "size": 3281065
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "i386_pentium4/hysteria-2.14.0-r1.apk",
+            "sha256": "1af41a26f125069b9cc94d3ab61e1f75d83338d1cddcc88d479ba86d8233d177",
+            "size": 9084427
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "i386_pentium4/ipt2socks-1.1.4-r3.apk",
+            "sha256": "9410c5fe03557130ab98a61ae3dd056c2440e77a164d614c9950950793c7749a",
+            "size": 23268
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "i386_pentium4/microsocks-1.0.5-r2.apk",
+            "sha256": "024a64ddf2d4d8682828005b83e12f55e7229899f167c5171a82109242632f02",
+            "size": 7656
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "i386_pentium4/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "27eeee8b76c358f49ff27cf0f3adb0a27c58a2beb8769bad1d614f7a5e6a060f",
+            "size": 4333330
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "i386_pentium4/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "816f06f636a430861ce83de8ac9b7e424f9781657d62da3c94e798d6bd6b6744",
+            "size": 3778668
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "i386_pentium4/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "73de8c3c43d16a8ba2eb456351cc2fa88b4b97825992fc6162be903a8cb605a4",
+            "size": 3021036
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "i386_pentium4/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "20ead8fe38e2846e8d309f7ae1f8d3b78a74cc105148934dd483b41cd6ced25e",
+            "size": 2968678
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "i386_pentium4/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "1d0889138f26d2eadd1696a2fc3f23051f50d03d14226adf9253f3740e4c172e",
+            "size": 3962029
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "i386_pentium4/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "a01fe067f97d11372c9d04310b36c7a519ee4dcc5c6c93427281c4f375713ea1",
+            "size": 927988
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "i386_pentium4/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "392c60da8c6e82729314042b8667ab3af5cb528a9fd27902144824ae53b6db68",
+            "size": 2840
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "i386_pentium4/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "475bb2b62646e29a5f501fc9cc026259fe57f248c6acd5dc926d197fb6d6c8ca",
+            "size": 56623
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "i386_pentium4/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "7b4f4589acc7690aa09705ca53f35f614f65375f8e9c2b5a369bfc89ad898bd8",
+            "size": 2876
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "i386_pentium4/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "834755578520d4d16ad50dc21062c7abe74157edf61c8c5ebbe72ca6e8aece17",
+            "size": 50788
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "i386_pentium4/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "caf19d2a2b15686e6e982809013f69e0296b7af270f8807e144928c1197a48ac",
+            "size": 57773
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "i386_pentium4/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "940b01711e65cfefe0e3f9ef417a0218f06bae3e609acabe900274f7dbce803f",
+            "size": 27981
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "i386_pentium4/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "f12161f10f497d3f9b6530f2125aa81b4d98dd70494e2d31dc76774431f945e9",
+            "size": 29534
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "i386_pentium4/sing-box-1.14.7-r1.apk",
+            "sha256": "0611e3a3b98e7af33bcb12fd08a110edf5136777b4ee42dd61cad00024fb8dba",
+            "size": 20312714
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "i386_pentium4/tcping-0.3-r1.apk",
+            "sha256": "2d10a7054cb8cfdfcb8e727bbdbfcece2feb04aa915d943830eda7f5a5a403c8",
+            "size": 4087
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "i386_pentium4/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "i386_pentium4/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "c1562228797ecba889412f0968b21c960664a879aa7eae59a783978f87360759",
+            "size": 6625243
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "i386_pentium4/xray-core-26.11.9-r1.apk",
+            "sha256": "be98ef12704c0d83663a09e99c73cb34aacc6d87783c96aa6214df10957b956a",
+            "size": 11508856
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "i386_pentium4/xray-plugin-1.8.24-r1.apk",
+            "sha256": "0d4e6c34f9164395ec113463e6a11d283e27472ff0e3f1260e163ba3583c10e4",
+            "size": 7128555
+          }
+        ]
+      }
+    },
+    {
+      "name": "aarch64_cortex-a53",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a53/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "dfd2bc56ca020ad610d1b937e2ad13f2e7c423f8b655d791274c3b21c290f51f",
+            "size": 384825
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a53/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "dd31950dcd1bbcff6ff9b083d19114b198848b913c7bd70aabb14e8faa38f2d6",
+            "size": 24440
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a53/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "cb4a493b1f614c8b4fc197b9981f358cbd3d195511f95ab61b4f917597e5021f",
+            "size": 25576
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a53/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "7c4fd968e181188ad5877cf678c0e784a664a281c80c82c29f455c740793ff7c",
+            "size": 21665
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a53/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "c2726ab03c80cc47aa74b19fa2eda959035daadbd22ee31570857c9ede4ec1d1",
+            "size": 21952
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a53/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "cd493db930b7a9234241d11972e32bd5fcc359b790b201cc319aadafab24d4f1",
+            "size": 875954
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a53/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "84762f5a0c616bd33b875f46e5667fb44e84efb7151bb102f24c7f76728b819c",
+            "size": 17564
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "aarch64_cortex-a53/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "c631db86ef8cda4aa81bdbbcaab735f3f016cb8426716433bffe996fb0a23c84",
+            "size": 270125
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "aarch64_cortex-a53/dns2socks-2.1-r3.apk",
+            "sha256": "ba08825c0ffe133756824c500965cdd0cf88e18fd87d8195bac493816c802b07",
+            "size": 11475
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "aarch64_cortex-a53/geoview-0.2.9-r1.apk",
+            "sha256": "b09b308d56562452f179a42370a7dbd7f765706181ae02abc13633867d037f71",
+            "size": 2984698
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "aarch64_cortex-a53/hysteria-2.14.0-r1.apk",
+            "sha256": "23000ae84ac2cc2a68652f83740bf843bb3c32b02151d9da6bd76e928a3ae11c",
+            "size": 8515400
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "aarch64_cortex-a53/ipt2socks-1.1.4-r3.apk",
+            "sha256": "8050ba6c368b6d6c8f4677429d8280c5f019e4165abd7b7e51e2ae3663e96442",
+            "size": 26250
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "aarch64_cortex-a53/microsocks-1.0.5-r2.apk",
+            "sha256": "013c5e8910a90512a8198b780278d4050a92ba56eeed3f28e44b4bf909b7140d",
+            "size": 8412
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "aarch64_cortex-a53/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "42d60aad4ad3d2505a8e395cb89940189471b3f5a633a766dc7568eb69e87859",
+            "size": 3990068
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "aarch64_cortex-a53/shadow-tls-0.2.25-r1.apk",
+            "sha256": "06e85147223154e5b5b2172660fa50718b5fd89493c5f38e54d0c101b8477cfe",
+            "size": 1534634
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a53/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "e088e7aa335a2f3b4ee00842801bc09ddde10abb38ff3f9b327caf1597ea2e6b",
+            "size": 3890094
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a53/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "ff5614c1e4707bf357e95f5fdfc841ab8063424648722117d88ac3679ae736dc",
+            "size": 3129580
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a53/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "bdce48da5f49e1851b22ba2a3db47eb273059eba15730a73f2e622f5b24e05c6",
+            "size": 3074871
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a53/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "ee562b28799ed8ba665245c6b13639477ac698dba0ba871c06f2b3655340ec15",
+            "size": 4075712
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a53/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "1e5ccd86e3feb301ff39ae7f4315603bc55ff55cf41bee560ac858c4800c19b6",
+            "size": 908304
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a53/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "b47806181946520eac196c173411a5e871a2232fe4d5a56f6fb1ef0a26eb21cf",
+            "size": 3146
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a53/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "c08f6a6b5cc45e8638ae593f89a073e5d123feaafe7d7072071b3ffda69e1e61",
+            "size": 63496
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a53/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "3f67a76c01bf5ec17a4507f8eb865f5fda572623fac5b8014c3120b7553c0207",
+            "size": 2880
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a53/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "c1e810609e0fff16786686dacbaf9b325ddf8786dc2097caea14290904b06fa4",
+            "size": 56201
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a53/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "97154e07f995416358b876b59f1924d1312f55bc5ba800ab7773e81953029e8b",
+            "size": 66624
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a53/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "1b8f0b147554b2a35c3c7bf380a1ddd14ad2241f5c40e02662553ea996d8f554",
+            "size": 31675
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a53/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "9ff652f6d961682d32ff623571baa93a8bc79a9dd44a21f7c43c2badd275d4b0",
+            "size": 34217
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "aarch64_cortex-a53/sing-box-1.14.7-r1.apk",
+            "sha256": "e63b577f2c11c5aa9041f0c28f6f8634374042c163951b13f70aad11920a9510",
+            "size": 19469922
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "aarch64_cortex-a53/tcping-0.3-r1.apk",
+            "sha256": "821d3be38dc6fe983307ab11b3085f4c26e4ab32b4ea2e8b27b81bbd9326c7b3",
+            "size": 4265
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "aarch64_cortex-a53/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "aarch64_cortex-a53/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "aarch64_cortex-a53/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "9a5aaba88219f4926f8e81ecc31a748fce4416b714096d5b7fa4924df7e41ae3",
+            "size": 6245353
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "aarch64_cortex-a53/xray-core-26.11.9-r1.apk",
+            "sha256": "55b53052726883099648d3c15aafa91b5ce5b88dc7329d4a3e592e71623e6a68",
+            "size": 10949992
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "aarch64_cortex-a53/xray-plugin-1.8.24-r1.apk",
+            "sha256": "b881fd81b9a64bd31876a99cd9ea6fd58abcd2461e548b4ff33b8b04a22170b2",
+            "size": 6734727
+          }
+        ]
+      }
+    },
+    {
+      "name": "aarch64_cortex-a72",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a72/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "026161faed118604b59aaee54829a9cd604dbecac175495a8bd568a8ee1b92bc",
+            "size": 384824
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a72/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "adf3d073fbbc48767187a5101862b5292f0889db11f424ef31d4a944a48d3de9",
+            "size": 24440
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a72/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "3d14e51856bc256ba2bf96b52e8b3c954daa550a1ef5daf45b869717d155065a",
+            "size": 25574
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a72/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "f4ba789c3c8d01113cd840ff348882ba2eb1a2cb4142a07f0849377dbd68a69b",
+            "size": 21670
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a72/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "13c3c9fcf253620af7c4798396f3ade64176105b30ceff98777f16c92591619e",
+            "size": 21952
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a72/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "663c405f9338df760be9b86cb10821da13a610a54e7b43a30b5d59baaf29d415",
+            "size": 875957
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a72/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "bd4f1c8e010205ad7cf7b0b522b84fbe7d3420436405b3ee82c0300e97d8723a",
+            "size": 17564
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "aarch64_cortex-a72/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "239a1fdf5c2dfd06b4123168e28eb4c32b758d87f060119eab024ebf05ec997d",
+            "size": 270126
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "aarch64_cortex-a72/dns2socks-2.1-r3.apk",
+            "sha256": "66e1219b25c465c291558367789ac1d7cce4306335791b6b3737f2780a2f589a",
+            "size": 11534
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "aarch64_cortex-a72/geoview-0.2.9-r1.apk",
+            "sha256": "43399e0301e6c7f4ac5b41fffede5afc579d3fd8e5e55a6b6dba4229981b0526",
+            "size": 2984715
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "aarch64_cortex-a72/hysteria-2.14.0-r1.apk",
+            "sha256": "f0fb10434a3f5a05ca53e7e8fdd50498d2f0ae5cc2554e2a059f41045769b0a6",
+            "size": 8515400
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "aarch64_cortex-a72/ipt2socks-1.1.4-r3.apk",
+            "sha256": "874048d51a08f88695c53fbf73e8b60995011906b71f070aa03bb509ef326a22",
+            "size": 26269
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "aarch64_cortex-a72/microsocks-1.0.5-r2.apk",
+            "sha256": "26b44665658021c41acbffad46cc261002eb71abc5002cc7a58ee9cecce89d7a",
+            "size": 8410
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "aarch64_cortex-a72/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "1130df97de187abcbdc908655b4ac36dd9052a1fe81f09dff9d90e0062284906",
+            "size": 3869916
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "aarch64_cortex-a72/shadow-tls-0.2.25-r1.apk",
+            "sha256": "28a8192af357b39c532c707fcc99212199a06f6fc54370875d364052481d78a6",
+            "size": 1534640
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a72/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "cab4a2f70c6eb22eeccf7ff0b8627083abb8c5abf9643bb289e05421038317f1",
+            "size": 3891581
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a72/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "77719d88bb84934d411c341a2c14b635a1cec4cc1622f4d0f919d930dc5a2378",
+            "size": 3131301
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a72/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "985746002e725c38efeb0f992e5e15a5e6f3d2d9445609201cce3d6a7587712b",
+            "size": 3077411
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a72/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "a9cb031fb3efe194c05bd03c388e299041bfad5658e6654c19d62885fef27091",
+            "size": 4077231
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a72/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "d482247431360ec026ea507d9f983f7342f56f48abce634580952c9c1bd27814",
+            "size": 908306
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a72/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "f8e3162ce608c156c603b62e8009bfedf66c40f7d4cc8bd4db3ea2a2e5431ea1",
+            "size": 3144
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a72/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "b172a8c2fc0e08f00029afb9a3ccd3ab3aa695dfc70a3b9b44f0630e3792449a",
+            "size": 63578
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a72/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "c510106227b86eb8dbfd15a9e421389ce9e6916f6563887c39919b8114759981",
+            "size": 2879
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a72/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "dec68b4f0aa5e254e5ed4c120f589d7b08afac886b0d4bb404ebdc503c7ca856",
+            "size": 56310
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a72/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "85f78321178fcdb9a59a0fdc216bd3fe9a7c81da04ba0729c5da670cd72e59e9",
+            "size": 66717
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a72/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "2d82b8455ba1e5bb68e08195a4244e775d045638988bceb0b12cc4db760a95cd",
+            "size": 31760
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a72/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "0fa6ed89335e03ce462952bd0919bae8a27f517125127bce2d4aab0be6923c9f",
+            "size": 34279
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "aarch64_cortex-a72/sing-box-1.14.7-r1.apk",
+            "sha256": "3758a8a3d8bb219e6a7b90ab507fc63327bd676f287673c42bbb586213b4d22b",
+            "size": 19469943
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "aarch64_cortex-a72/tcping-0.3-r1.apk",
+            "sha256": "98dc00a46529accce8bef7d359a81ec3131a7c342238d0b0854241d7e658c381",
+            "size": 4268
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "aarch64_cortex-a72/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "aarch64_cortex-a72/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "aarch64_cortex-a72/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "806b1b5b9a5deaa76895abb35a704498b65769e154f0ff4a0da1def7ddf11ea3",
+            "size": 6245373
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "aarch64_cortex-a72/xray-core-26.11.9-r1.apk",
+            "sha256": "a2f01e891f0ed48f3e334930c7eff0b41a3c845018bd500b8835941b3245b1ea",
+            "size": 10949995
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "aarch64_cortex-a72/xray-plugin-1.8.24-r1.apk",
+            "sha256": "ccbc900a434068e9c6a32bcb38b5b56492ac138dfa71ee7334c6e3987f8b82e4",
+            "size": 6734740
+          }
+        ]
+      }
+    },
+    {
+      "name": "aarch64_cortex-a76",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a76/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "2a95797f61b8e988ff68273fcf7eb829a266285626c4a31837aaec9a8a261a21",
+            "size": 384827
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a76/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "f5b6309865ef939aec8d01ad6b0fdb865ab2ead3d2588e5c124399cc2a2bb531",
+            "size": 24440
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a76/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "0f29386acfaaf6d1a9060c626c050b8b731edf1a6d912cc0e027a2c5589e36b7",
+            "size": 25575
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a76/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "b524fa4e11dfe0d895ead52cbc43d7d8cb4a1f06e2fcfb6c77cc81ec8091c36c",
+            "size": 21668
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a76/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "58f96ca51f4e9ddc9afab6830d636cfa6b9201e3ba8d562472c54f506dcb1cab",
+            "size": 21953
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "aarch64_cortex-a76/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "ad371d39fd216785d81beb89e34be20ed8b4ba8c3d8830a703641b12e265f967",
+            "size": 875959
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_cortex-a76/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "28cbe13fdc128484340760c7675bf6e67760167f730deab17dc50029364eb2ec",
+            "size": 17564
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "aarch64_cortex-a76/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "ae9adbc5313fcb798efc9d6fb3d62c1a507a4c1b6ebe0e5fa42fa626e9b14a02",
+            "size": 270128
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "aarch64_cortex-a76/dns2socks-2.1-r3.apk",
+            "sha256": "d335b5198536a74529caa6a36a80ca4ef92cefa6ba88f9c85bbd694a5a2af0d1",
+            "size": 11535
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "aarch64_cortex-a76/geoview-0.2.9-r1.apk",
+            "sha256": "4bfb65f3c2e9179e22915dcb7bede995ca866a70073dee6e4859f38c8ef9620e",
+            "size": 2973715
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "aarch64_cortex-a76/hysteria-2.14.0-r1.apk",
+            "sha256": "c7b2a9ccb47703d651d5e8396aeed143457a25d276dffe3c8c55db6b305520e6",
+            "size": 8484832
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "aarch64_cortex-a76/ipt2socks-1.1.4-r3.apk",
+            "sha256": "9e440ac9e2fd8e2e366052b531ac3a28a966ae2a604945e13ec2f05ee0e5f3f6",
+            "size": 26271
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "aarch64_cortex-a76/microsocks-1.0.5-r2.apk",
+            "sha256": "cc022cd7122eba9f3b510f1aff12d2d3695bb43ee0b3c7e31c55a73e018cc2eb",
+            "size": 8413
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "aarch64_cortex-a76/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "c0f24e9e13520deef24633669cef0f7fc792fa91696eee88536de18ea032ce2a",
+            "size": 3971804
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "aarch64_cortex-a76/shadow-tls-0.2.25-r1.apk",
+            "sha256": "f32063233c0154e8c6a7c97ca44d97339bb6c5a6026b90691095f15de0a46fbf",
+            "size": 1534644
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a76/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "9bcb084e2f497adef7a42c6d515371564096862ef4cc18eed348f9444aa0e363",
+            "size": 3891576
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a76/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "92e1f404a84c590e0d1fe974cdd6e1c158f7b30a4d4840ee6d8b82e543b93a01",
+            "size": 3131301
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a76/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "1a42611ea0810dd82f8653ed1ece24fd2fef7781aaee839edd63acc677e9c0ff",
+            "size": 3077416
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a76/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "91e67bd60c0d07e39b1853b661de539a13fddc364da2b3d341bebf4fc8934cb5",
+            "size": 4077231
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "aarch64_cortex-a76/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "2017235995161b2323d49d1aba75e8cbba29a9700f45b72cf0a853f0052554c4",
+            "size": 908303
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a76/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "21a098a82dba2ae8d6faed09367f912a697e6c928d0a51ca83422c3b51da263a",
+            "size": 3143
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a76/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "d56ac9c03ab8b8a57a8f8e6abe17e7a0a15e7f41138da27074e8844c99376ad0",
+            "size": 63578
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a76/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "c77fee4aea4c2d2fe607891082233451c8b23b4b0c58f3b177dcee8f0a0b66eb",
+            "size": 2880
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a76/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "3fb3a743d1b8af7dd3434e2c3f7d6b5806c65a124c5a8db336cb5bfabd38b2c0",
+            "size": 56309
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "aarch64_cortex-a76/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "4691522aeced63052c762f77fb4ab6533ac5e163311077217635179613a27e0f",
+            "size": 66719
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a76/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "019941317eed2c898594885dfa3354315e6a09c75c70f54e26584304d1985674",
+            "size": 31759
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "aarch64_cortex-a76/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "e716ff4f40637d689bc4011df2e4dd6cf32a3002268ee43ce6a587e1cfdc7af7",
+            "size": 34281
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "aarch64_cortex-a76/sing-box-1.14.7-r1.apk",
+            "sha256": "7c84425e8d8d6947b8f750e3670c27589d326ec95c9a6997e45c2f32b9433c2d",
+            "size": 19359819
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "aarch64_cortex-a76/tcping-0.3-r1.apk",
+            "sha256": "9494b1910149a01b3290ffe7bd7c01bf5e797ab98961b76d715566c71dc8dd99",
+            "size": 4269
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "aarch64_cortex-a76/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "aarch64_cortex-a76/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "aarch64_cortex-a76/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "945b3aa8472c9519bef9868f01b8f9a4e4674c32c9888289d60bded7b01951a7",
+            "size": 6218304
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "aarch64_cortex-a76/xray-core-26.11.9-r1.apk",
+            "sha256": "3ff422cb87056ee7c3fc8f4ea3e837d4a24f3da68d9d2e1900ec8fc947cbe9a1",
+            "size": 10900987
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "aarch64_cortex-a76/xray-plugin-1.8.24-r1.apk",
+            "sha256": "42ac956fe1e13edff2eb0af3c4e6f1c9d9c075fe2109d3a25253f39cfc3603ef",
+            "size": 6702384
+          }
+        ]
+      }
+    },
+    {
+      "name": "aarch64_generic",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "aarch64_generic/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "7a0797678a21082a32707bbbd22ef9dcc35b2bcf557eb4c3a3c0b4ab7bad0dda",
+            "size": 384824
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "aarch64_generic/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "7a28c38c5ccf9f9fd2f503c42baa00549c509c163681a968df5d7af642db9f60",
+            "size": 24439
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "aarch64_generic/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "2b613b6eef3468eac7fcf9b6d407a4acc6521ff4249a65ccd9e15dbe5795e8c1",
+            "size": 25575
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_generic/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "ca97e57900ec13a6c967b59d170577e4be3c0cf850f903a0ca1ccbfd3c1e2469",
+            "size": 21667
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "aarch64_generic/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "8b1dbda6cfdca44c9deff34d16390cbe9d6dcfcbe5964c8520975f2016b55c34",
+            "size": 21952
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "aarch64_generic/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "abbcd5a4d2a4875a5cfe4cc9fa1c4d8092c09bbb29246fc7a437114ea10be1b9",
+            "size": 875954
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "aarch64_generic/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "9d425aa1231facacba20d16eabe6d499d0a308579c72c10a647c6f2f23a691ac",
+            "size": 17565
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "aarch64_generic/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "34126f7e12a60341c92dff1200fa95d4ba2506264a009d7ccc3c45c69b68e381",
+            "size": 270122
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "aarch64_generic/dns2socks-2.1-r3.apk",
+            "sha256": "ccfbf1c88bf69504a953c1f00d97209696fff92397620368c134464095401576",
+            "size": 11482
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "aarch64_generic/geoview-0.2.9-r1.apk",
+            "sha256": "95f226a7f668e245506e09ce02e99465b7d7e1bc10281dc190746461b9542a83",
+            "size": 2984714
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "aarch64_generic/hysteria-2.14.0-r1.apk",
+            "sha256": "0b1b79444c772d811c143a53f05686936ad2962b20f56dcec21b4fd115a3a0ec",
+            "size": 8515408
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "aarch64_generic/ipt2socks-1.1.4-r3.apk",
+            "sha256": "8eecfdc68e9a5d56be126988d5607b18f03903e89f9a3c237341f86edd9074a2",
+            "size": 26270
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "aarch64_generic/microsocks-1.0.5-r2.apk",
+            "sha256": "4e09f999b0a0c0af85d9cc59dd683bdc359da6df139e9910c228aa67f7d4d8f4",
+            "size": 8420
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "aarch64_generic/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "283082766617deeb1b974ae9432d2cf3cf8a50a924f01860265bdf715434e28d",
+            "size": 3971802
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "aarch64_generic/shadow-tls-0.2.25-r1.apk",
+            "sha256": "666a6d2001681c1ec67ddd9bc1744447374c6d17b749b283081daf8dd7344595",
+            "size": 1547451
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "aarch64_generic/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "ae104b69284c861f6bedc9d4c77fbafabd61feeec22f00cc2faa2024d44d5330",
+            "size": 3890436
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "aarch64_generic/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "cf4094fe430210d6532db762ccc126afbf81a1f1b297c29eef341b0b2b9b9f97",
+            "size": 3130081
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "aarch64_generic/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "bb8d194186c333acad7e562eda8689205d3aa511f78d73a64b2ab416d88846ab",
+            "size": 3075452
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "aarch64_generic/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "8ef737713aaf9e35fa225a6ecceb1696ec72ac026c8183c5f3172710f36b31a7",
+            "size": 4076134
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "aarch64_generic/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "9838ce2bfe14c395f057ae7ae23c5aff09deac722fcbd303ddc380ff0161e56e",
+            "size": 908275
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "aarch64_generic/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "1c6b508a1ad01c05b4c96ff0845646b058cbc392801a9898a60233f3d216462e",
+            "size": 3132
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "aarch64_generic/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "643ac94edd0383478e01b446b20ddbfee925666557d809846121a780ac176eed",
+            "size": 63544
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "aarch64_generic/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "7aa6edaa18bae166c1eb05dd65569879cdc5b5616b4ed8da2d36f84673c5677f",
+            "size": 2876
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "aarch64_generic/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "3d31d5b854f36a5ccd1872c0aa8d6c94e29a2eca82c19979a17a020c6d640338",
+            "size": 56293
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "aarch64_generic/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "08523f86de44e91737458139d2cd279831c993990ebd31f618dd39308f059978",
+            "size": 66708
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "aarch64_generic/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "b4a3c7ad34053f20ef673c22cfb2ea6b98c8ffa879eef7157e85a19b3e03c481",
+            "size": 31764
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "aarch64_generic/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "49bc714a1c0b31e53bf5b62c8eaf07adf765b8004c73e7314466bda827f21b3a",
+            "size": 34252
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "aarch64_generic/sing-box-1.14.7-r1.apk",
+            "sha256": "3f70173aa96f037c4e41704041ee30328b23ab60206c4f3ae39d7faa4bfe77b5",
+            "size": 19469929
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "aarch64_generic/tcping-0.3-r1.apk",
+            "sha256": "0e81c20209170eab04b4bd54a0cb1a8a7aa8f836f99d20c14bee6b66a2916932",
+            "size": 4267
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "aarch64_generic/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "aarch64_generic/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "aarch64_generic/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "ce1b1192275e38a742681c8e5c1b103bedd46e5b92d69445913f885ffe1a9c13",
+            "size": 6245377
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "aarch64_generic/xray-core-26.11.9-r1.apk",
+            "sha256": "7620eaf6e831ba862f2d54b1cb369db5cae11339f68b0ecb7a0c1ee9f5e95c61",
+            "size": 10950004
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "aarch64_generic/xray-plugin-1.8.24-r1.apk",
+            "sha256": "ef52ba46f6a294c55b94d01258e7a021344e75771ebf319eff080ff2d8ba358d",
+            "size": 6734746
+          }
+        ]
+      }
+    },
+    {
+      "name": "arm_cortex-a7_neon-vfpv4",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "217895831adad06085c0682c2574675d70b90e42f239d4e22a07b27fca61cf04",
+            "size": 384825
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "49ee93da9c0dea275a246f5c8d942570ce6f9ba400b57457f53fc1881675ef5e",
+            "size": 24439
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "152e705d2c76b070b6cd453c8408bd13814284408553e88c80a7a21806d35742",
+            "size": 25575
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "7a1ade552ec8404cb9b63b370622722d602ded8500fc926609b6f109b05209b5",
+            "size": 21666
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "0149c19a2a5ca1775bcde11fe274731f1479766475a2cc2a33775955e031dab6",
+            "size": 21948
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "fda3f2b3f950d187229f26b908758c964d3168347778862402899e4f12856120",
+            "size": 875956
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "arm_cortex-a7_neon-vfpv4/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "bb7d19339ab053f2246819a846e31cdfca71184eacc801238fdd46dd4263c603",
+            "size": 17565
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "a7e8ff14d35a2a7ebb9e1b621825f1c82639327fe84e64f579b0fc3eda0b9df5",
+            "size": 270309
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "arm_cortex-a7_neon-vfpv4/dns2socks-2.1-r3.apk",
+            "sha256": "5ce4ac75bff2f965b4184a85282fbfec6c3135630661f5b31305e33e0f28f1ca",
+            "size": 11196
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/geoview-0.2.9-r1.apk",
+            "sha256": "58a494e5829d7963d52cc8c98602d23fbd909b4b6e626b14518fe399ea023101",
+            "size": 3209017
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/hysteria-2.14.0-r1.apk",
+            "sha256": "1966c0f4583570fbac6e9fd27228922fe78f9d056abe414a3de135cb06cc39dd",
+            "size": 8957076
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "arm_cortex-a7_neon-vfpv4/ipt2socks-1.1.4-r3.apk",
+            "sha256": "6aa55c5a3e7109c0d7a3ceb5dac9237e287554fc14428b4f06b5133ed0d8e0a7",
+            "size": 26014
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "arm_cortex-a7_neon-vfpv4/microsocks-1.0.5-r2.apk",
+            "sha256": "bed9c32b56c0eff1a403f19e1096d91f0a2880a5e92486c3d814ed9b63fecdb3",
+            "size": 7762
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "arm_cortex-a7_neon-vfpv4/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "599bdcd180cb24e96600fc81a867060c3c8bb282787474c884eb88087318c677",
+            "size": 3813842
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadow-tls-0.2.25-r1.apk",
+            "sha256": "0ace9b5fe57c9cda7e3a0b81e9b6405596c585eb8bdd76954ee6b2851528f02e",
+            "size": 1166504
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "d67cc7f1f63de9fb81bef6f9c3983bbb1726acc50eb41ee89101cbd2a00e2cc1",
+            "size": 3509278
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "939cb3122adf936b42f26abf09d6305f099004123e5afc0c128f5d63e45d23a6",
+            "size": 2781760
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "f99ffb74fd9c45c8f84d72d3753d8706772095238e7baf7d3ea023ed521960bf",
+            "size": 2730791
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "6ea6732b72cd774c545fd04b0fc485c25ac7ed3c4c6d1c470644bd8e92ed72a9",
+            "size": 3685771
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "c147fdcea01f78ae7281fae0728f1489064897f5a5549e5fae27e2e8142c5542",
+            "size": 846920
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "977f9642e34881489c8b9bd4daf94ea70bb236898b50621e42e39116b901854d",
+            "size": 2812
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "661767e1124e40ca5357b32262ecb3c5fe992f0726a4fa635f94b6e11456051f",
+            "size": 61381
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "d0302397b66d484eee5a76057ba5251dcc17b2dd348254849e8c2647376beffc",
+            "size": 2885
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "5ef1c2c65f8d34068357c814719b47aa90727d27098c2613bf455ce4c02977d2",
+            "size": 55264
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a7_neon-vfpv4/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "23bba0f8fa566bda9e0518e3f6a003492adc8fe1a59492fcd26eb819b659aa57",
+            "size": 65138
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "arm_cortex-a7_neon-vfpv4/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "1ed63b49bafd018d1f3849ffa4aa8dcc7ad74208eb55db705b052a621909481e",
+            "size": 27903
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "arm_cortex-a7_neon-vfpv4/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "e86aa33cc4c730dee67c880ced9702c7febdaccc3074c3a75a5cf0034568d852",
+            "size": 30287
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/sing-box-1.14.7-r1.apk",
+            "sha256": "90da270145527db67f79bcc57eae29ae9d1eeb8430955dc246ef503e36bb0094",
+            "size": 20023704
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/tcping-0.3-r1.apk",
+            "sha256": "8c36d210cc4db6e53c891fd5046f50ba90ef9a0fa616915f799b5f666de40bbf",
+            "size": 3927
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "arm_cortex-a7_neon-vfpv4/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "ef40c3aab693f0ac08111aaf3e476f255fc9ba52e6f60aada04414225a07750b",
+            "size": 6547646
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/xray-core-26.11.9-r1.apk",
+            "sha256": "bf81d254c505008e0ec542940dabef6ff7e901f2cf68103465f7c3bdb2ab0bf6",
+            "size": 11437366
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "arm_cortex-a7_neon-vfpv4/xray-plugin-1.8.24-r1.apk",
+            "sha256": "0467c3e551226a58367ebf35351dbf949ea53ffdf71da2befb6c0db260ddb088",
+            "size": 7006406
+          }
+        ]
+      }
+    },
+    {
+      "name": "arm_cortex-a9_vfpv3-d16",
+      "feeds": {
+        "passwall2": [
+          {
+            "package": "luci-app-passwall2",
+            "version": "26.12.1-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-app-passwall2-26.12.1-r1.apk",
+            "sha256": "2118ba47e6fcb281d9bddeb4a8db905c35c9bbf5638bbd3b2d578d14c3883d10",
+            "size": 384826
+          },
+          {
+            "package": "luci-i18n-passwall2-fa",
+            "version": "26.12.1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-i18n-passwall2-fa-26.12.1.apk",
+            "sha256": "362321d29dff4a52f77830c79993f440fd07327817c536e6aa085c8a39c70fca",
+            "size": 24439
+          },
+          {
+            "package": "luci-i18n-passwall2-ru",
+            "version": "26.12.1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-i18n-passwall2-ru-26.12.1.apk",
+            "sha256": "f2a701477308fd56543cc32bd629ca1c3ff5de6ad0749bc9345b2e700d77290b",
+            "size": 25576
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-cn",
+            "version": "26.12.1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-i18n-passwall2-zh-cn-26.12.1.apk",
+            "sha256": "f69b79b514c9d6e9e7c3985ac98647a0eeb9d037b347702ac14eaa7a530f881e",
+            "size": 21666
+          },
+          {
+            "package": "luci-i18n-passwall2-zh-tw",
+            "version": "26.12.1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-i18n-passwall2-zh-tw-26.12.1.apk",
+            "sha256": "09b1d9d872120e808262e6a162b70cacb2bf7095dc0b6e591c40e4f564908029",
+            "size": 21951
+          }
+        ],
+        "passwall_luci": [
+          {
+            "package": "luci-app-passwall",
+            "version": "26.12.1-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-app-passwall-26.12.1-r1.apk",
+            "sha256": "7b19e00131ebe23eee1a66c028e61e1fac865f431a561a5a4cb48d15b6383ec8",
+            "size": 875956
+          },
+          {
+            "package": "luci-i18n-passwall-zh-cn",
+            "version": "26.12.1",
+            "file": "arm_cortex-a9_vfpv3-d16/luci-i18n-passwall-zh-cn-26.12.1.apk",
+            "sha256": "f4c84d7fee586a443bf9fefa9c4f6489b9b2527f56203f42330f0a1776028a98",
+            "size": 17564
+          }
+        ],
+        "passwall_packages": [
+          {
+            "package": "chinadns-ng",
+            "version": "2025.08.09-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/chinadns-ng-2025.08.09-r1.apk",
+            "sha256": "b0b3afaebaa230b8386667645e96b6c432db7ad38d623df618b51f4f0d60fa9f",
+            "size": 270310
+          },
+          {
+            "package": "dns2socks",
+            "version": "2.1-r3",
+            "file": "arm_cortex-a9_vfpv3-d16/dns2socks-2.1-r3.apk",
+            "sha256": "0e93560f80c1b25161f44637c6910c5cc26302493b64ef0950d65bfd2443df36",
+            "size": 11221
+          },
+          {
+            "package": "geoview",
+            "version": "0.2.9-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/geoview-0.2.9-r1.apk",
+            "sha256": "f0be4bf2c923b2b1ad7f420795fd73c1d03a141e656739a6f12b477077c425cd",
+            "size": 3209100
+          },
+          {
+            "package": "hysteria",
+            "version": "2.14.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/hysteria-2.14.0-r1.apk",
+            "sha256": "b55dce15eec83855ea099c7b4e269f3356d9fb1abb8211418e6be62c43ccb774",
+            "size": 8956819
+          },
+          {
+            "package": "ipt2socks",
+            "version": "1.1.4-r3",
+            "file": "arm_cortex-a9_vfpv3-d16/ipt2socks-1.1.4-r3.apk",
+            "sha256": "869156c6f139947d7c557df6a00d4ceae7f73f8a7c7e461e69391d50c11332b2",
+            "size": 26321
+          },
+          {
+            "package": "microsocks",
+            "version": "1.0.5-r2",
+            "file": "arm_cortex-a9_vfpv3-d16/microsocks-1.0.5-r2.apk",
+            "sha256": "17a451cec49e75a21e364e59184b4699e82ba6b8ca89f16ce4c437985c2f657b",
+            "size": 7806
+          },
+          {
+            "package": "naiveproxy",
+            "version": "154.0.8037.49-r5",
+            "file": "arm_cortex-a9_vfpv3-d16/naiveproxy-154.0.8037.49-r5.apk",
+            "sha256": "b9fa6e5f5ccca3c7abb0289de093edb23c93af67ed5bdfc59f591e35f80d621d",
+            "size": 3829102
+          },
+          {
+            "package": "shadow-tls",
+            "version": "0.2.25-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadow-tls-0.2.25-r1.apk",
+            "sha256": "b13cedd6d094c47342133dc471622931462823dc7e90d65a0a41ed1123eadc5e",
+            "size": 1166481
+          },
+          {
+            "package": "shadowsocks-rust-sslocal",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocks-rust-sslocal-1.25.0-r1.apk",
+            "sha256": "931a11ddf4aa5208d52beb745fdb52569ee8c93c48d8bb9c582bdf20798985b2",
+            "size": 3509229
+          },
+          {
+            "package": "shadowsocks-rust-ssmanager",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocks-rust-ssmanager-1.25.0-r1.apk",
+            "sha256": "3d71fdcf1ed5ea50e02ad8328613f4bccab49bbe2892178c8db3c76ea1e466aa",
+            "size": 2781643
+          },
+          {
+            "package": "shadowsocks-rust-ssserver",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocks-rust-ssserver-1.25.0-r1.apk",
+            "sha256": "ec856307a184a51fc78788c9860b5df6a74b8196c420daf385c38b6b24a28591",
+            "size": 2730843
+          },
+          {
+            "package": "shadowsocks-rust-ssservice",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocks-rust-ssservice-1.25.0-r1.apk",
+            "sha256": "16a12c46888479fe1ffa9a747b3f7ad7526be94f28be32e60101c8203054c983",
+            "size": 3685675
+          },
+          {
+            "package": "shadowsocks-rust-ssurl",
+            "version": "1.25.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocks-rust-ssurl-1.25.0-r1.apk",
+            "sha256": "dcc5a2c0437924d6743e74318b8b0851024450548af812fe6e34b45fea09f0f2",
+            "size": 846869
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-check",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocksr-libev-ssr-check-2.5.6-r13.apk",
+            "sha256": "c96adfc1605db4934418c618e6954ec9e557e6e855103a6a4ba757e947b6b8d5",
+            "size": 2813
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-local",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocksr-libev-ssr-local-2.5.6-r13.apk",
+            "sha256": "016f80e748afcf745977dc71486f95ed3aa996f6b2e40c4278a29b19b37b7798",
+            "size": 61342
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-nat",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocksr-libev-ssr-nat-2.5.6-r13.apk",
+            "sha256": "20d83d385cd0e59ab309c9c9b5ff8718509f5cbb176d468300d301583c05a7dc",
+            "size": 2883
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-redir",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocksr-libev-ssr-redir-2.5.6-r13.apk",
+            "sha256": "111b110d9e7f1ae567a353d79664c127f5567f093abf67cd2732ee56d71f5859",
+            "size": 55056
+          },
+          {
+            "package": "shadowsocksr-libev-ssr-server",
+            "version": "2.5.6-r13",
+            "file": "arm_cortex-a9_vfpv3-d16/shadowsocksr-libev-ssr-server-2.5.6-r13.apk",
+            "sha256": "3b1c38a209ef9b313e2b92c93fefa33836156323895e381ac23919a6962d1ca5",
+            "size": 64937
+          },
+          {
+            "package": "simple-obfs-client",
+            "version": "0.0.5-r3",
+            "file": "arm_cortex-a9_vfpv3-d16/simple-obfs-client-0.0.5-r3.apk",
+            "sha256": "a0bba6cd83cf745ac4b3c570496868acbd003fa68b21f83871cc40482fafb7f7",
+            "size": 27978
+          },
+          {
+            "package": "simple-obfs-server",
+            "version": "0.0.5-r3",
+            "file": "arm_cortex-a9_vfpv3-d16/simple-obfs-server-0.0.5-r3.apk",
+            "sha256": "d4c41348f016ea7db4edfa65b817d63faac30ee8fe2c3c553401b408e8892947",
+            "size": 30366
+          },
+          {
+            "package": "sing-box",
+            "version": "1.14.7-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/sing-box-1.14.7-r1.apk",
+            "sha256": "86e8ced449a9b7e6052b9db7ac551eb8c9b580d92a2eaf20ffbb64f9ff0946f0",
+            "size": 20023301
+          },
+          {
+            "package": "tcping",
+            "version": "0.3-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/tcping-0.3-r1.apk",
+            "sha256": "0b6424a8d38b7d737c6310940d31717f59a4282571338f87a93b90115b6f6693",
+            "size": 3931
+          },
+          {
+            "package": "v2ray-geoip",
+            "version": "202611260018.1",
+            "file": "arm_cortex-a9_vfpv3-d16/v2ray-geoip-202611260018.1.apk",
+            "sha256": "2a4fc7bdcf2b3fef548bf67f656faac6a38d7109d0ab7dd11d198a31e8641d7e",
+            "size": 3590506
+          },
+          {
+            "package": "v2ray-geosite",
+            "version": "202611262204.1",
+            "file": "arm_cortex-a9_vfpv3-d16/v2ray-geosite-202611262204.1.apk",
+            "sha256": "a81a4bb845877758bb0689fc7f12f1f983b8c369c777d0d41a3dc99527c201cd",
+            "size": 3785993
+          },
+          {
+            "package": "v2ray-plugin",
+            "version": "5.57.0-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/v2ray-plugin-5.57.0-r1.apk",
+            "sha256": "ccba3172d09dfc148b318c952b51d91d865c5a8dd8bceb357e82ac59ed05681b",
+            "size": 6547774
+          },
+          {
+            "package": "xray-core",
+            "version": "26.11.9-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/xray-core-26.11.9-r1.apk",
+            "sha256": "6c10cfd8a3026b4a0dd258f73f09ecfa5a9b06f0842067a67a50a1f8979e280d",
+            "size": 11437387
+          },
+          {
+            "package": "xray-plugin",
+            "version": "1.8.24-r1",
+            "file": "arm_cortex-a9_vfpv3-d16/xray-plugin-1.8.24-r1.apk",
+            "sha256": "bab1c678acd79c8bb67fdb05ec7ef31650322752022deb4f85ab4459bd2c257c",
+            "size": 7006854
+          }
+        ]
+      }
+    }
+  ]
+}
